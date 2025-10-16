@@ -1,5 +1,8 @@
 # GMAgent
-
+The official implementation of GMAgent: A Graph-oriented Multi-agent Collaboration Framework for Text-attributed Graph Analysis (TMLR 2025).
+The core code has been provided in this repository.
+A complete reproduction guide and additional scripts are being organized and will be uploaded (coming soon).
+![framework](.\framework.svg)
 
 ## Requirements
 
